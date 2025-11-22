@@ -1,0 +1,5 @@
+{
+  "name": "FizikMaster - YKS Soru Hazırlayıcı",
+  "description": "MEB müfredatına ve ÖSYM formatına uygun, yapay zeka destekli lise düzeyi fizik sorusu oluşturma platformu.",
+  "requestFramePermissions": []
+}
